@@ -169,6 +169,7 @@ Some people have had success using RS ASIO with [wineasio](https://www.wineasio.
 - RME Babyface PRO
 - RME HDSPe AIO
 - RME Multiface with HDSPe PCIe
+- [Roland GO:MIXER](docs/roland_go_mixer/README.md), using ASIO4ALL v2
 - Roland Rubix 22
 - Roland Rubix 44
 - [Roland UA-1G](https://github.com/mdias/rs_asio/issues/291#issuecomment-1179084242)
